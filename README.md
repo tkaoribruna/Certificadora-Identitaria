@@ -11,7 +11,7 @@ O sistema estrutura-se em dois ecossistemas complementares para equilibrar a dis
 
 ---
 
-## Índice
+## Sumário
 
 1. [Funcionalidades](#funcionalidades)
 
